@@ -1,6 +1,6 @@
-import { createWhatsAppLink } from "../config/contact.js";
-import Icon from "./Icon.jsx";
-import WhatsAppIcon from "./WhatsAppIcon.jsx";
+import { createWhatsAppLink } from "../../config/contact.js";
+import Icon from "../shared/Icon.jsx";
+import WhatsAppIcon from "../shared/WhatsAppIcon.jsx";
 
 export default function Hero() {
   return (
@@ -74,7 +74,7 @@ export default function Hero() {
           style={{ "--delay": "400ms" }}
         >
           <img
-            src="/electricista gabriel.webp"
+            src="/images/electricista gabriel.webp"
             alt="Técnico electricista profesional"
             fetchpriority="high"
           />

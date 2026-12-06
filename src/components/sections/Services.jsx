@@ -1,8 +1,8 @@
 import { useState, useEffect } from "react";
-import { SERVICES } from "../data/content.js";
-import { createWhatsAppLink } from "../config/contact.js";
-import Icon from "./Icon.jsx";
-import SectionHeader from "./SectionHeader.jsx";
+import { SERVICES } from "../../data/content.js";
+import { createWhatsAppLink } from "../../config/contact.js";
+import Icon from "../shared/Icon.jsx";
+import SectionHeader from "../shared/SectionHeader.jsx";
 
 export default function Services() {
   const [activeTab, setActiveTab] = useState(0);

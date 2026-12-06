@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
-import { createWhatsAppLink } from "../config/contact.js";
-import { NAV_ITEMS } from "../data/content.js";
-import Icon from "./Icon.jsx";
-import Logo from "./Logo.jsx";
-import WhatsAppIcon from "./WhatsAppIcon.jsx";
+import { createWhatsAppLink } from "../../config/contact.js";
+import { NAV_ITEMS } from "../../data/content.js";
+import Icon from "../shared/Icon.jsx";
+import Logo from "../shared/Logo.jsx";
+import WhatsAppIcon from "../shared/WhatsAppIcon.jsx";
 
 function scrollToSection(id) {
   const element = document.getElementById(id);

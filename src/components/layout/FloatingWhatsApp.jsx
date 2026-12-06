@@ -1,5 +1,5 @@
-import { createWhatsAppLink } from "../config/contact.js";
-import WhatsAppIcon from "./WhatsAppIcon.jsx";
+import { createWhatsAppLink } from "../../config/contact.js";
+import WhatsAppIcon from "../shared/WhatsAppIcon.jsx";
 
 export default function FloatingWhatsApp() {
   return (

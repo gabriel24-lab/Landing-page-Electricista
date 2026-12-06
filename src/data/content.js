@@ -23,7 +23,7 @@ export const SERVICES = [
   {
     icon: "snowflake",
     title: "Aire acondicionado",
-    image: "/aires-acondicionados.webp",
+    image: "/images/aires-acondicionados.webp",
     summary:
       "Instalación, mantenimiento y reparación profesional para tu confort.",
     isMain: true,
@@ -38,7 +38,7 @@ export const SERVICES = [
   {
     icon: "bolt",
     title: "Servicios eléctricos",
-    image: "/servicios-electricos.webp",
+    image: "/images/servicios-electricos.webp",
     summary:
       "Soluciones seguras, eficientes y bajo norma para tu tranquilidad.",
     items: [
@@ -52,7 +52,7 @@ export const SERVICES = [
   {
     icon: "tool",
     title: "Reparación de equipos eléctricos",
-    image: "/reparacion-equipos-electricos.webp",
+    image: "/images/reparacion-equipos-electricos.webp",
     summary: "Diagnóstico y arreglo de electrodomésticos para el hogar.",
     items: [
       "Lavadoras",

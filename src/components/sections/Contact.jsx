@@ -1,7 +1,7 @@
 import { useState } from "react";
-import { CONTACT_DETAILS, WHATSAPP_NUMBER } from "../config/contact.js";
-import Icon from "./Icon.jsx";
-import WhatsAppIcon from "./WhatsAppIcon.jsx";
+import { CONTACT_DETAILS, WHATSAPP_NUMBER } from "../../config/contact.js";
+import Icon from "../shared/Icon.jsx";
+import WhatsAppIcon from "../shared/WhatsAppIcon.jsx";
 
 const initialForm = { name: "", email: "", phone: "", message: "" };
 

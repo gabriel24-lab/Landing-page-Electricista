@@ -1,4 +1,4 @@
-import Icon from "./Icon.jsx";
+import Icon from "../shared/Icon.jsx";
 
 export default function WhyMe() {
   return (
@@ -18,7 +18,7 @@ export default function WhyMe() {
 
         <div className="about-image-hybrid" data-reveal="right">
           <img
-            src="/hero_split.webp"
+            src="/images/hero_split.webp"
             alt="Trabajo eléctrico profesional y seguro"
             loading="lazy"
           />
