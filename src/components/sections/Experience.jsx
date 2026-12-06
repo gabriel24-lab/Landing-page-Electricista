@@ -4,7 +4,7 @@ export default function Experience() {
       <div className="experience-container">
         <div className="experience-portrait" data-reveal="left">
           <img
-            src="/electricista gabriel.webp"
+            src="/images/electricista gabriel.webp"
             alt="Técnico en acción"
             loading="lazy"
           />

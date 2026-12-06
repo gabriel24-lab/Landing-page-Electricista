@@ -1,6 +1,6 @@
-import { createWhatsAppLink } from "../config/contact.js";
-import { NAV_ITEMS } from "../data/content.js";
-import Logo from "./Logo.jsx";
+import { createWhatsAppLink } from "../../config/contact.js";
+import { NAV_ITEMS } from "../../data/content.js";
+import Logo from "../shared/Logo.jsx";
 
 function scrollToSection(id) {
   document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });

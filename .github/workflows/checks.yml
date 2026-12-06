@@ -1,0 +1,30 @@
+name: Revisar el sitio
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v4
+
+      - name: Preparar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Revisar el código
+        run: npm run lint
+
+      - name: Comprobar que el sitio compila
+        run: npm run build

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
-import { TESTIMONIALS } from "../data/content.js";
-import Icon from "./Icon.jsx";
-import SectionHeader from "./SectionHeader.jsx";
+import { TESTIMONIALS } from "../../data/content.js";
+import Icon from "../shared/Icon.jsx";
+import SectionHeader from "../shared/SectionHeader.jsx";
 
 export default function Testimonials() {
   const [active, setActive] = useState(0);

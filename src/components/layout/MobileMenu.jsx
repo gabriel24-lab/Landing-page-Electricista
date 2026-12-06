@@ -1,7 +1,7 @@
-import { createWhatsAppLink } from "../config/contact.js";
-import { NAV_ITEMS } from "../data/content.js";
-import Icon from "./Icon.jsx";
-import WhatsAppIcon from "./WhatsAppIcon.jsx";
+import { createWhatsAppLink } from "../../config/contact.js";
+import { NAV_ITEMS } from "../../data/content.js";
+import Icon from "../shared/Icon.jsx";
+import WhatsAppIcon from "../shared/WhatsAppIcon.jsx";
 
 function scrollToSection(id, onClose) {
   onClose();

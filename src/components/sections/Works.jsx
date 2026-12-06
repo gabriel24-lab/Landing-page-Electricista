@@ -1,34 +1,34 @@
 import { useState, useRef } from "react";
-import Icon from "./Icon.jsx";
+import Icon from "../shared/Icon.jsx";
 
 const WORKS_DATA = [
   {
     id: 1,
-    img: "/work_1.webp",
+    img: "/images/work_1.webp",
     title: "Tablero Eléctrico Industrial",
     cols: 2,
   },
   {
     id: 2,
-    imgs: ["/Instalacion1.webp", "/Instalacion2.webp"],
+    imgs: ["/images/Instalacion1.webp", "/images/Instalacion2.webp"],
     title: "Instalación de Aire Acondicionado",
     cols: 1,
   },
-  { id: 3, img: "/work_3.webp", title: "Cableado Comercial", cols: 1 },
-  { id: 4, img: "/work_4.webp", title: "Mantenimiento de Maquinaria", cols: 1 },
+  { id: 3, img: "/images/work_3.webp", title: "Cableado Comercial", cols: 1 },
+  { id: 4, img: "/images/work_4.webp", title: "Mantenimiento de Maquinaria", cols: 1 },
   {
     id: 5,
-    video: "/Trabajo1 video.mp4",
+    video: "/videos/Trabajo1 video.mp4",
     title: "Chequeo de tableros",
     cols: 1,
   },
   {
     id: 6,
-    video: "/Trabajo 2 video.mp4",
+    video: "/videos/Trabajo 2 video.mp4",
     title: "Mantenimiento Motor Aleman 15KW voltaje 440V",
     cols: 1,
   },
-  { id: 7, video: "/Trabajo 3 video.mp4", title: "Mantenimiento ", cols: 2 },
+  { id: 7, video: "/videos/Trabajo 3 video.mp4", title: "Mantenimiento ", cols: 2 },
 ];
 
 function VideoCard({ work, index }) {
